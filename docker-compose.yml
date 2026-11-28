@@ -1,0 +1,61 @@
+services:
+  web:
+    build: ./src/frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    expose:
+      - "3000"
+  backend:
+    build: ./src/backend
+    volumes:
+      - trustroom-data:/data/trustroom
+    restart: unless-stopped
+    depends_on:
+      - banking-api
+      - ocr
+    environment:
+      LLM_NAME: ${LLM_NAME:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      BANKING_API_BASE_URL: ${BANKING_API_BASE_URL:-http://banking-api:8000/api}
+      OCR_BASE_URL: ${OCR_BASE_URL:-http://ocr:8002}
+      TRUSTROOM_DATA_DIR: /data/trustroom
+      DEMO_LOGIN: ${DEMO_LOGIN:-1}
+    expose:
+      - "8000"
+  banking-api:
+    image: ghcr.io/tiziano-schacht-ti8m/trustroom-banking-api:latest
+    restart: unless-stopped
+    environment:
+      DEMO_TODAY: "2026-11-27"
+    expose:
+      - "8000"
+  ocr:
+    image: ghcr.io/tiziano-schacht-ti8m/trustroom-ocr:latest
+    restart: unless-stopped
+    expose:
+      - "8002"
+  banking-frontend:
+    build:
+      context: ./starter/banking-frontend
+      dockerfile: ../../src/banking-nginx/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - banking-api
+    environment:
+      API_URL: https://trustli-api.apertool.ch/api
+      TRUSTROOM_URL: https://trustli-room.apertool.ch
+    expose:
+      - "8090"
+  mcp:
+    build:
+      context: ./src
+      dockerfile: mcp/Dockerfile
+    environment:
+      BANKING_API_BASE_URL: http://banking-api:8000/api
+    depends_on:
+      - banking-api
+    restart: unless-stopped
+volumes:
+  trustroom-data:

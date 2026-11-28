@@ -1,0 +1,175 @@
+{
+  "issuer": "ti&m Demo Bank AG",
+  "note": "Fictitious demo products of ti&m Demo Bank AG. Facts are general properties; no interest rates, returns or prices are shown.",
+  "products": [
+    {
+      "id": "budget_coach",
+      "name": "Budget coach and debt counselling partner",
+      "tagline": "A free and confidential conversation about your monthly budget.",
+      "facts": [
+        "Free and confidential; no obligation.",
+        "Goes through income, fixed costs and open bills together.",
+        "Early contact usually keeps options open and avoids reminder fees."
+      ],
+      "disclaimer": "Information, not a recommendation. The advisor decides nothing for you.",
+      "advisor_note": "Budget coaching requested",
+      "tagline_de": "Ein kostenloses, vertrauliches Gespräch über Ihr Monatsbudget.",
+      "facts_de": [
+        "Kostenlos und vertraulich, ohne Verpflichtung.",
+        "Einnahmen, fixe Kosten und offene Rechnungen werden gemeinsam angeschaut.",
+        "Früher Kontakt hält meist Optionen offen und vermeidet Mahngebühren."
+      ],
+      "disclaimer_de": "Information, keine Empfehlung. Die Beratung entscheidet nichts für Sie.",
+      "name_de": "Kostenlose und vertrauliche Budgetberatung",
+      "topics": [
+        "budget"
+      ]
+    },
+    {
+      "id": "insurance_check",
+      "name": "Insurance check",
+      "tagline": "An overview of your policies and premiums with your advisor.",
+      "facts": [
+        "Lists your current policies and what each one covers.",
+        "Shows premium changes next to your own payments.",
+        "Independent of any purchase."
+      ],
+      "disclaimer": "Information, not a recommendation to change a policy.",
+      "advisor_note": "Insurance check requested",
+      "topics": []
+    },
+    {
+      "id": "pillar3a",
+      "name": "Pillar 3a retirement account",
+      "tagline": "Tied pension savings for retirement, paid in by standing order or transfer.",
+      "facts": [
+        "The money is tied to retirement; early withdrawal is only possible in defined cases, for example buying your main home or leaving Switzerland.",
+        "You can see how much you paid in this year from your own bookings.",
+        "The yearly maximum for employees is published by the Swiss Federal Tax Administration (estv.admin.ch). Check the current limit.",
+        "Which solution suits you is a question for your advisor; no comparison of providers is made here."
+      ],
+      "disclaimer": "General information, not a recommendation to buy. No tax effects or returns are shown. Talk to an advisor for the details.",
+      "advisor_note": "Pillar 3a information requested",
+      "tagline_de": "Gebundenes Vorsorgesparen fürs Alter, einbezahlt per Dauerauftrag oder Überweisung.",
+      "facts_de": [
+        "Das Geld ist an die Vorsorge gebunden; ein früher Bezug ist nur in bestimmten Fällen möglich, zum Beispiel für den Kauf des Hauptwohnsitzes oder beim Wegzug aus der Schweiz.",
+        "Aus Ihren eigenen Buchungen sehen Sie, wie viel Sie dieses Jahr eingezahlt haben.",
+        "Das jährliche Maximum für Angestellte veröffentlicht die Eidgenössische Steuerverwaltung (estv.admin.ch). Bitte den aktuellen Wert prüfen.",
+        "Welche Lösung passt, klären Sie mit Ihrer Beratung; hier gibt es keinen Anbietervergleich."
+      ],
+      "disclaimer_de": "Allgemeine Information, keine Kaufempfehlung. Es werden weder Steuereffekte noch Renditen gezeigt.",
+      "name_de": "Säule-3a-Vorsorgekonto",
+      "topics": [
+        "pension"
+      ]
+    },
+    {
+      "id": "goal_savings",
+      "name": "Savings account with a goal",
+      "tagline": "A separate savings pot with a name, a target and an automatic monthly transfer.",
+      "facts": [
+        "Keeps the money for one goal apart from everyday spending.",
+        "A standing order moves the amount on a day you choose; you can change or stop it at any time.",
+        "Interest conditions are shown in the product sheet, not here."
+      ],
+      "disclaimer": "General information, not a recommendation to buy.",
+      "advisor_note": "Goal savings account information requested",
+      "tagline_de": "Ein eigener Spartopf mit Namen, Zielbetrag und regelmässiger Überweisung.",
+      "facts_de": [
+        "Hält das Geld für ein Ziel getrennt vom Alltag.",
+        "Ein Dauerauftrag verschiebt den Betrag an einem Tag Ihrer Wahl; Sie können ihn jederzeit ändern oder stoppen.",
+        "Die Zinskonditionen stehen im Produktblatt, nicht hier."
+      ],
+      "disclaimer_de": "Allgemeine Information, keine Kaufempfehlung.",
+      "name_de": "Sparkonto mit Ziel",
+      "topics": [
+        "saving",
+        "goal"
+      ]
+    },
+    {
+      "id": "mortgage_consultation",
+      "name": "Mortgage consultation",
+      "tagline": "A conversation about financing, affordability and the options for your home.",
+      "facts": [
+        "Covers your current financing, upcoming deadlines and open questions.",
+        "No offer is made in this view; conditions are agreed with your advisor.",
+        "Your documents and figures from the TrustRoom can be handed over as a summary."
+      ],
+      "disclaimer": "Information, not a recommendation. Mortgage decisions are taken with your advisor.",
+      "advisor_note": "Mortgage consultation requested",
+      "topics": []
+    },
+    {
+      "id": "emergency_fund",
+      "name": "Savings account for an emergency fund",
+      "tagline": "A separate account for unexpected costs, available when you need it.",
+      "facts": [
+        "Keeps your reserve apart from everyday spending.",
+        "You can pay in by standing order and take money out when you need it.",
+        "Interest conditions are shown in the product sheet, not here."
+      ],
+      "disclaimer": "General information, not a recommendation to buy.",
+      "advisor_note": "Emergency fund savings account requested",
+      "topics": [
+        "saving",
+        "emergency"
+      ],
+      "name_de": "Sparkonto für den Notgroschen",
+      "tagline_de": "Ein eigenes Konto für Unvorhergesehenes, verfügbar wenn Sie es brauchen.",
+      "facts_de": [
+        "Hält Ihre Reserve getrennt von den Alltagsausgaben.",
+        "Sie können per Dauerauftrag einzahlen und bei Bedarf Geld beziehen.",
+        "Die Zinskonditionen stehen im Produktblatt, nicht hier."
+      ],
+      "disclaimer_de": "Allgemeine Information, keine Kaufempfehlung."
+    },
+    {
+      "id": "fund_savings_plan",
+      "name": "Fund savings plan",
+      "tagline": "A fixed amount goes into a fund every month; you choose the amount and can stop at any time.",
+      "facts": [
+        "The value of fund units can go down as well as up; you may get back less than you paid in.",
+        "You choose the monthly amount and can change or stop it at any time.",
+        "Which fund fits is a question for your advisor; no comparison is made here."
+      ],
+      "disclaimer": "General information, not investment advice or a recommendation to buy.",
+      "advisor_note": "Fund savings plan information requested",
+      "topics": [
+        "saving"
+      ],
+      "name_de": "Fondssparplan",
+      "tagline_de": "Jeden Monat fliesst ein fester Betrag in einen Fonds; Sie bestimmen den Betrag und können jederzeit aufhören.",
+      "facts_de": [
+        "Der Wert von Fondsanteilen kann sinken wie steigen; Sie können weniger zurückerhalten, als Sie eingezahlt haben.",
+        "Sie wählen den Monatsbetrag und können ihn jederzeit ändern oder stoppen.",
+        "Welcher Fonds passt, klären Sie mit Ihrer Beratung; hier wird nichts verglichen."
+      ],
+      "disclaimer_de": "Allgemeine Information, keine Anlageberatung und keine Kaufempfehlung."
+    },
+    {
+      "id": "youth_savings",
+      "name": "Youth savings account",
+      "tagline": "A savings account in a child's name, for example for gifts and pocket money.",
+      "facts": [
+        "Parents or guardians manage it until the child is of age.",
+        "Money paid in stays with the child's account, apart from your own accounts.",
+        "Conditions are shown in the product sheet, not here."
+      ],
+      "disclaimer": "General information, not a recommendation to buy.",
+      "advisor_note": "Youth savings account information requested",
+      "topics": [
+        "child",
+        "saving"
+      ],
+      "name_de": "Jugendsparkonto",
+      "tagline_de": "Ein Sparkonto auf den Namen eines Kindes, zum Beispiel für Geschenke und Taschengeld.",
+      "facts_de": [
+        "Eltern oder Erziehungsberechtigte verwalten es, bis das Kind volljährig ist.",
+        "Einzahlungen bleiben auf dem Konto des Kindes, getrennt von Ihren eigenen Konten.",
+        "Die Konditionen stehen im Produktblatt, nicht hier."
+      ],
+      "disclaimer_de": "Allgemeine Information, keine Kaufempfehlung."
+    }
+  ]
+}
